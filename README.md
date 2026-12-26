@@ -1,4 +1,6 @@
-```
+'''
+<img width="3840" height="2160" alt="zwei-erpel-auf-dem-wasser-alexander-koester-wallpaper-3840x2160" src="https://github.com/user-attachments/assets/0949563d-871e-4f84-be2c-1312be25f36b" />
+
 ```
 [![TryHackMe](https://img.shields.io/badge/TRYHACKME-think0btw-212c42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/think0btw)
 [![Linux User](https://img.shields.io/badge/Advanced-USER-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#)
